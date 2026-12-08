@@ -1,0 +1,22 @@
+body{
+    margin 0
+    color
+    background: #b3e3b1;
+}
+
+h1{
+   color: #BA0000;
+}
+
+.tagline{
+    color: #ba2237;
+}
+
+.luna-card{
+    background: #b3e3b1;
+    border: 2px solid #255e35;
+}
+
+#message {
+  font-style: italic;
+}
